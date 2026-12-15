@@ -1,0 +1,101 @@
+TransactionID,TransactionDate,CustomerID,ProductName,Category,Quantity,UnitPrice,TotalAmount,PaymentMethod,Region
+TXN000001,2026-10-17,CUST00029,Wireless Mouse,Accessories,1,1149.00,1149.00,Card,Bangalore
+TXN000002,2025-04-15,CUST00174,USB-C Hub,Accessories,1,2249.00,2249.00,UPI,Bangalore
+TXN000003,2025-08-27,CUST00130,Wireless Mouse,Accessories,1,999.00,999.00,Net Banking,Bangalore
+TXN000004,2026-04-05,CUST00151,1TB External SSD,Storage,3,4999.00,14997.00,Card,Coimbatore
+TXN000005,2026-03-09,CUST00088,1TB External SSD,Storage,1,5949.00,5949.00,Cash,Chennai
+TXN000006,2025-04-05,CUST00098,Laptop Backpack,Accessories,4,1349.00,5396.00,Cash,Chennai
+TXN000007,2026-04-16,CUST00138,Laptop Backpack,Accessories,1,1399.00,1399.00,Cash,Coimbatore
+TXN000008,2026-09-26,CUST00093,Portable Speaker,Electronics,1,1399.00,1399.00,Card,Hyderabad
+TXN000009,2025-03-23,CUST00219,Webcam,Electronics,2,2099.00,4198.00,Net Banking,Coimbatore
+TXN000010,2026-01-09,CUST00042,MicroSD Card 256GB,Storage,1,1449.00,1449.00,Cash,Coimbatore
+TXN000011,2026-12-01,CUST00166,USB-C Hub,Accessories,2,1399.00,2798.00,Card,Bangalore
+TXN000012,2026-04-19,CUST00098,1TB External SSD,Storage,3,9049.00,27147.00,Card,Coimbatore
+TXN000013,2025-11-29,CUST00216,Mechanical Keyboard,Accessories,4,2599.00,10396.00,Cash,Mumbai
+TXN000014,2025-10-02,CUST00017,Portable Speaker,Electronics,4,4599.00,18396.00,Cash,Bangalore
+TXN000015,2026-11-03,CUST00128,Wi-Fi 6 Router,Networking,2,6599.00,13198.00,Cash,Bangalore
+TXN000016,2025-09-10,CUST00191,1TB External SSD,Storage,2,9749.00,19498.00,Net Banking,Hyderabad
+TXN000017,2025-08-13,CUST00036,Mesh Wi-Fi System,Networking,3,8149.00,24447.00,UPI,Bangalore
+TXN000018,2026-10-05,CUST00041,Gigabit Ethernet Switch,Networking,2,2199.00,4398.00,Net Banking,Delhi
+TXN000019,2025-09-15,CUST00142,Wireless Mouse,Accessories,3,1099.00,3297.00,Cash,Coimbatore
+TXN000020,2025-12-15,CUST00029,128GB USB Drive,Storage,1,699.00,699.00,UPI,Coimbatore
+TXN000021,2025-09-27,CUST00129,Smart Watch,Electronics,5,8449.00,42245.00,Cash,Coimbatore
+TXN000022,2026-06-04,CUST00156,Portable Speaker,Electronics,1,1949.00,1949.00,Card,Delhi
+TXN000023,2026-06-28,CUST00001,2TB External HDD,Storage,1,5849.00,5849.00,Cash,Hyderabad
+TXN000024,2025-09-03,CUST00015,Webcam,Electronics,5,5099.00,25495.00,UPI,Coimbatore
+TXN000025,2026-05-13,CUST00209,USB-C Hub,Accessories,1,1299.00,1299.00,Net Banking,Delhi
+TXN000026,2025-06-19,CUST00068,Gigabit Ethernet Switch,Networking,5,3149.00,15745.00,Card,Coimbatore
+TXN000027,2025-11-16,CUST00103,MicroSD Card 256GB,Storage,4,1599.00,6396.00,Net Banking,Chennai
+TXN000028,2025-09-11,CUST00058,USB-C Hub,Accessories,1,1949.00,1949.00,Card,Delhi
+TXN000029,2025-08-14,CUST00002,USB-C Hub,Accessories,1,1049.00,1049.00,UPI,Hyderabad
+TXN000030,2025-03-14,CUST00132,Webcam,Electronics,3,3249.00,9747.00,Card,Delhi
+TXN000031,2025-05-16,CUST00186,Mesh Wi-Fi System,Networking,3,10099.00,30297.00,Net Banking,Bangalore
+TXN000032,2025-04-07,CUST00025,Gigabit Ethernet Switch,Networking,2,4049.00,8098.00,Net Banking,Coimbatore
+TXN000033,2025-02-25,CUST00173,Laptop Backpack,Accessories,2,849.00,1698.00,Cash,Chennai
+TXN000034,2025-09-12,CUST00050,Portable Speaker,Electronics,2,4399.00,8798.00,Net Banking,Bangalore
+TXN000035,2025-10-13,CUST00119,Webcam,Electronics,2,1949.00,3898.00,UPI,Chennai
+TXN000036,2026-10-30,CUST00139,Wireless Mouse,Accessories,5,649.00,3245.00,Card,Bangalore
+TXN000037,2026-02-21,CUST00125,Mesh Wi-Fi System,Networking,4,9699.00,38796.00,UPI,Bangalore
+TXN000038,2026-01-24,CUST00001,Wi-Fi 6 Router,Networking,5,4149.00,20745.00,Net Banking,Hyderabad
+TXN000039,2026-03-10,CUST00179,Mesh Wi-Fi System,Networking,1,8949.00,8949.00,Card,Chennai
+TXN000040,2026-08-17,CUST00189,Mechanical Keyboard,Accessories,1,4249.00,4249.00,UPI,Delhi
+TXN000041,2026-05-04,CUST00129,Smart Watch,Electronics,5,2699.00,13495.00,UPI,Bangalore
+TXN000042,2025-03-12,CUST00153,USB-C Hub,Accessories,2,1649.00,3298.00,Card,Delhi
+TXN000043,2026-09-01,CUST00011,USB-C Hub,Accessories,3,2199.00,6597.00,Cash,Hyderabad
+TXN000044,2025-07-29,CUST00172,2TB External HDD,Storage,1,5049.00,5049.00,Card,Coimbatore
+TXN000045,2026-10-23,CUST00077,USB Wi-Fi Adapter,Networking,5,1099.00,5495.00,UPI,Chennai
+TXN000046,2026-04-15,CUST00160,Laptop Backpack,Accessories,2,899.00,1798.00,Cash,Bangalore
+TXN000047,2025-12-24,CUST00018,Webcam,Electronics,1,3849.00,3849.00,Net Banking,Delhi
+TXN000048,2025-11-06,CUST00157,Wireless Mouse,Accessories,4,1099.00,4396.00,Cash,Coimbatore
+TXN000049,2025-04-17,CUST00035,1TB External SSD,Storage,4,5699.00,22796.00,Card,Hyderabad
+TXN000050,2025-10-16,CUST00155,Portable Speaker,Electronics,1,3149.00,3149.00,Cash,Delhi
+TXN000051,2026-05-16,CUST00065,Mechanical Keyboard,Accessories,2,2149.00,4298.00,Cash,Chennai
+TXN000052,2025-01-04,CUST00086,Bluetooth Headphones,Electronics,6,5349.00,32094.00,Card,Coimbatore
+TXN000053,2026-03-29,CUST00142,Gigabit Ethernet Switch,Networking,1,1849.00,1849.00,Card,Delhi
+TXN000054,2025-02-06,CUST00214,MicroSD Card 256GB,Storage,2,1799.00,3598.00,Net Banking,Bangalore
+TXN000055,2025-02-12,CUST00079,MicroSD Card 256GB,Storage,4,949.00,3796.00,Card,Coimbatore
+TXN000056,2025-09-13,CUST00171,Laptop Backpack,Accessories,3,1349.00,4047.00,Net Banking,Delhi
+TXN000057,2025-06-08,CUST00061,Smart Watch,Electronics,4,4249.00,16996.00,UPI,Bangalore
+TXN000058,2025-12-07,CUST00201,Gigabit Ethernet Switch,Networking,1,3349.00,3349.00,UPI,Mumbai
+TXN000059,2025-02-09,CUST00220,Mesh Wi-Fi System,Networking,1,9799.00,9799.00,Net Banking,Hyderabad
+TXN000060,2025-11-09,CUST00211,Webcam,Electronics,1,2899.00,2899.00,Card,Mumbai
+TXN000061,2025-12-03,CUST00072,USB-C Hub,Accessories,1,1749.00,1749.00,Net Banking,Coimbatore
+TXN000062,2026-07-04,CUST00085,Wireless Mouse,Accessories,4,649.00,2596.00,Cash,Bangalore
+TXN000063,2026-08-18,CUST00068,Mechanical Keyboard,Accessories,2,2199.00,4398.00,Cash,Coimbatore
+TXN000064,2025-11-18,CUST00112,Laptop Backpack,Accessories,4,1399.00,5596.00,Card,Hyderabad
+TXN000065,2025-02-15,CUST00182,Gigabit Ethernet Switch,Networking,2,1799.00,3598.00,Card,Hyderabad
+TXN000066,2026-03-18,CUST00018,2TB External HDD,Storage,1,6249.00,6249.00,UPI,Coimbatore
+TXN000067,2025-11-04,CUST00130,128GB USB Drive,Storage,2,899.00,1798.00,Net Banking,Coimbatore
+TXN000068,2025-10-30,CUST00142,Bluetooth Headphones,Electronics,2,2499.00,4998.00,Net Banking,Coimbatore
+TXN000069,2025-06-28,CUST00158,128GB USB Drive,Storage,2,699.00,1398.00,UPI,Hyderabad
+TXN000070,2025-10-21,CUST00054,Gigabit Ethernet Switch,Networking,2,3849.00,7698.00,Net Banking,Coimbatore
+TXN000071,2025-08-07,CUST00131,Mesh Wi-Fi System,Networking,3,9149.00,27447.00,Cash,Delhi
+TXN000072,2026-11-11,CUST00163,2TB External HDD,Storage,4,4549.00,18196.00,Card,Coimbatore
+TXN000073,2025-11-14,CUST00058,Portable Speaker,Electronics,1,1899.00,1899.00,Card,Mumbai
+TXN000074,2026-09-18,CUST00218,USB-C Hub,Accessories,2,2349.00,4698.00,Card,Coimbatore
+TXN000075,2026-12-15,CUST00099,Mesh Wi-Fi System,Networking,1,12099.00,12099.00,UPI,Chennai
+TXN000076,2026-03-12,CUST00057,Smart Watch,Electronics,2,8599.00,17198.00,Card,Chennai
+TXN000077,2026-04-13,CUST00035,USB Wi-Fi Adapter,Networking,6,1399.00,8394.00,Cash,Mumbai
+TXN000078,2026-09-20,CUST00209,Gigabit Ethernet Switch,Networking,4,4649.00,18596.00,Net Banking,Mumbai
+TXN000079,2025-09-23,CUST00193,Webcam,Electronics,3,3249.00,9747.00,Net Banking,Coimbatore
+TXN000080,2025-09-02,CUST00071,USB Wi-Fi Adapter,Networking,3,699.00,2097.00,Card,Hyderabad
+TXN000081,2025-12-10,CUST00082,USB-C Hub,Accessories,1,1299.00,1299.00,Net Banking,Coimbatore
+TXN000082,2025-06-06,CUST00181,Portable Speaker,Electronics,2,1399.00,2798.00,Cash,Delhi
+TXN000083,2026-04-23,CUST00107,Mechanical Keyboard,Accessories,4,2549.00,10196.00,Net Banking,Delhi
+TXN000084,2026-12-14,CUST00006,Wi-Fi 6 Router,Networking,1,5549.00,5549.00,Cash,Hyderabad
+TXN000085,2026-02-04,CUST00219,Gigabit Ethernet Switch,Networking,2,3199.00,6398.00,Cash,Mumbai
+TXN000086,2026-05-13,CUST00008,Wi-Fi 6 Router,Networking,3,4649.00,13947.00,Net Banking,Coimbatore
+TXN000087,2025-06-19,CUST00216,USB Wi-Fi Adapter,Networking,6,799.00,4794.00,UPI,Mumbai
+TXN000088,2026-08-30,CUST00145,Wireless Mouse,Accessories,2,649.00,1298.00,Card,Mumbai
+TXN000089,2025-07-06,CUST00013,1TB External SSD,Storage,1,7399.00,7399.00,Net Banking,Hyderabad
+TXN000090,2025-12-12,CUST00195,Wi-Fi 6 Router,Networking,3,4249.00,12747.00,Net Banking,Hyderabad
+TXN000091,2025-03-25,CUST00121,Wireless Mouse,Accessories,2,1149.00,2298.00,Cash,Bangalore
+TXN000092,2026-10-28,CUST00018,Mechanical Keyboard,Accessories,1,4299.00,4299.00,Card,Bangalore
+TXN000093,2025-01-21,CUST00160,Bluetooth Headphones,Electronics,1,2799.00,2799.00,UPI,Delhi
+TXN000094,2025-08-12,CUST00120,1TB External SSD,Storage,1,9899.00,9899.00,UPI,Bangalore
+TXN000095,2025-11-15,CUST00028,Wireless Mouse,Accessories,1,1299.00,1299.00,Net Banking,Mumbai
+TXN000096,2025-07-23,CUST00020,Webcam,Electronics,3,2149.00,6447.00,Cash,Coimbatore
+TXN000097,2026-09-07,CUST00207,Laptop Backpack,Accessories,6,2049.00,12294.00,UPI,Hyderabad
+TXN000098,2026-06-30,CUST00110,MicroSD Card 256GB,Storage,2,999.00,1998.00,Cash,Chennai
+TXN000099,2026-03-07,CUST00211,Mesh Wi-Fi System,Networking,2,8349.00,16698.00,Cash,Coimbatore
+TXN000100,2026-04-16,CUST00182,Bluetooth Headphones,Electronics,1,4049.00,4049.00,Cash,Delhi
